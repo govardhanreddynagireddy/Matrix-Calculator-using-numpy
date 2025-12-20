@@ -2,54 +2,42 @@ Here’s a polished **README.md** you can use for your project. I’ve structure
 
 ---
 
-# 🧮 Matrix Calculator (Python + NumPy)
+# Matrix Calculator (Python + NumPy)
 
 A simple **Matrix Calculator** built in Python using **NumPy**.  
 This program allows users to input two square matrices and perform various matrix operations interactively.
 
 ---
 
-## ✨ Features
-- ✅ Input validation (only square matrices allowed)  
-- ➕ Matrix Addition  
-- ➖ Matrix Subtraction  
-- ✖️ Matrix Multiplication  
-- |A| Determinant calculation  
-- 🔄 Matrix Inverse (with error handling for non-invertible matrices)  
-- 🔁 Matrix Transpose  
-- 🚪 Exit option to quit the calculator  
+##  Features
+-  Input validation (only square matrices allowed)  
+-  Matrix Addition  
+-  Matrix Subtraction  
+-  Matrix Multiplication  
+-  Determinant calculation  
+-  Matrix Inverse (with error handling for non-invertible matrices)  
+-  Matrix Transpose  
+-  Exit option to quit the calculator  
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 ```
 matrix_calculator.py   # Main program file
-```
-
----
-
-## ⚙️ Requirements
+##  Requirements
 - Python 3.x  
 - NumPy library  
-
 Install NumPy if not already installed:
 ```bash
 pip install numpy
-```
 
----
-
-## ▶️ How to Run
+##  How to Run
 1. Clone or download this repository.  
 2. Open a terminal in the project directory.  
 3. Run the program:
    ```bash
    python matrix_calculator.py
-   ```
-
----
-
-## 🖥️ Usage Example
+##  Usage Example
 ### Input
 ```
 Enter details for Matrix A:
@@ -97,14 +85,14 @@ Inverse of Matrix A:
 
 ---
 
-## 🛠️ Code Highlights
+##  Code Highlights
 - **Input validation** ensures only square matrices are accepted.  
 - **Error handling** for non-invertible matrices using `np.linalg.LinAlgError`.  
 - Uses **NumPy** for efficient matrix operations.  
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 - Add support for non-square matrices (for addition, subtraction, multiplication).  
 - Implement eigenvalues and eigenvectors calculation.  
 - GUI version using Tkinter or PyQt.  
